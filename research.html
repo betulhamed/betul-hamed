@@ -16,10 +16,28 @@
   <meta name="twitter:image" content="https://betulhamed.github.io/betul-hamed/images/og-preview.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <svg class="watercolor-svg-defs" aria-hidden="true">
+    <defs>
+      <filter id="watercolor-edge" x="-15%" y="-15%" width="130%" height="130%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="7" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="48" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+  <div class="watercolor-bg" aria-hidden="true">
+    <div class="watercolor-washes">
+      <span class="wash wash--red"></span>
+      <span class="wash wash--moss"></span>
+      <span class="wash wash--grey"></span>
+      <span class="wash wash--red-low"></span>
+    </div>
+    <div class="watercolor-grain"></div>
+  </div>
+
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
@@ -68,13 +86,13 @@
           <div class="tag-row">
             <span class="tag tag--accent">Framing analysis</span>
           </div>
-          <h3>Framing Israeli military actions toward Syria in Haaretz and Ynet News</h3>
-          <p>A qualitative framing analysis of how the English editions of Haaretz and Ynet News covered Israeli military action and security policy toward Syria after 8 December 2024.</p>
+          <h3>Framing Israeli Military Incursions and Strikes in Post-Assad Syria in Haaretz and Ynet News</h3>
+          <p>A qualitative framing analysis of how the English editions of Haaretz and Ynet News covered Israeli military incursions, strikes, and security policy in post-Assad Syria after 8 December 2024.</p>
         </article>
       </div>
     </section>
 
-    <section class="section section--alt">
+    <section class="section section--tint-grey">
       <div class="container">
         <div class="section-header">
           <span class="kicker">Presentations &amp; Proposals</span>
@@ -83,6 +101,9 @@
 
         <div class="research-grid">
           <article class="card">
+            <div class="card-media">
+              <img src="images/research-syria-incursions.jpg" alt="Framing Israeli Military Incursions and Strikes in Post-Assad Syria presentation cover slide" />
+            </div>
             <div class="card-body">
               <div class="research-card-top">
                 <div class="research-card-tags">
@@ -91,15 +112,18 @@
                 </div>
                 <span class="research-year">2026</span>
               </div>
-              <h3 class="card-title">Framing Israeli Military Intervention in Post-Conflict Syria</h3>
+              <h3 class="card-title">Framing Israeli Military Incursions and Strikes in Post-Assad Syria</h3>
               <p class="card-text">A comparison of New York Times and Wall Street Journal coverage after Assad's fall, supervised by Dr. Nael Jebril. It finds that both rely on a preventive security frame and treat Israeli officials as the primary voices.</p>
               <div class="card-actions">
-                <a class="btn btn--primary btn--sm" href="https://canva.link/dtusmr9palvethy" target="_blank" rel="noopener noreferrer">View presentation</a>
+                <a class="btn btn--primary btn--sm" href="https://canva.link/fdavwfwjgxhia3p" target="_blank" rel="noopener noreferrer">View presentation</a>
               </div>
             </div>
           </article>
 
           <article class="card">
+            <div class="card-media">
+              <img src="images/research-digital-occupation.jpg" alt="Digital Occupation: Gaza's High-Tech Enclosure presentation cover slide" />
+            </div>
             <div class="card-body">
               <div class="research-card-top">
                 <div class="research-card-tags">
@@ -111,12 +135,15 @@
               <h3 class="card-title">Digital Occupation: Gaza's High-Tech Enclosure</h3>
               <p class="card-text">An Arabic discussion of Helga Tawil-Souri's article, which argues that Israel's 2005 withdrawal from Gaza changed the occupation rather than ending it. It explores control through telecoms, internet infrastructure and surveillance.</p>
               <div class="card-actions">
-                <a class="btn btn--primary btn--sm" href="https://canva.link/shp10eq8sddo1iq" target="_blank" rel="noopener noreferrer">View presentation</a>
+                <a class="btn btn--primary btn--sm" href="https://canva.link/7hvzxzcj0k9lob7" target="_blank" rel="noopener noreferrer">View presentation</a>
               </div>
             </div>
           </article>
 
           <article class="card">
+            <div class="card-media">
+              <img src="images/research-cruel-cool.jpg" alt="Cruel but Cool: How Israeli Soldiers Turn War Crimes into Online Spectacle presentation cover slide" />
+            </div>
             <div class="card-body">
               <div class="research-card-top">
                 <div class="research-card-tags">
@@ -128,12 +155,15 @@
               <h3 class="card-title">Cruel but Cool: How Israeli Soldiers Turn War Crimes into Online Spectacle</h3>
               <p class="card-text">A study design examining soldiers' self-recorded Gaza videos as covered by Al Jazeera, CNN and Channel 4 News. It combines visual thematic analysis and critical discourse analysis through the lens of digital militarism.</p>
               <div class="card-actions">
-                <a class="btn btn--primary btn--sm" href="https://canva.link/f482bo24a8g3dzf" target="_blank" rel="noopener noreferrer">View presentation</a>
+                <a class="btn btn--primary btn--sm" href="https://canva.link/f7oue4z0hbu7t2f" target="_blank" rel="noopener noreferrer">View presentation</a>
               </div>
             </div>
           </article>
 
           <article class="card">
+            <div class="card-media">
+              <img src="images/research-netanyahu.jpg" alt="Framing Netanyahu's 2024 U.S. Congress Speech presentation cover slide" />
+            </div>
             <div class="card-body">
               <div class="research-card-top">
                 <div class="research-card-tags">
@@ -145,12 +175,15 @@
               <h3 class="card-title">Framing Netanyahu's 2024 U.S. Congress Speech</h3>
               <p class="card-text">A qualitative framing analysis of 15 articles: 6 from The New York Times, 5 from The Times of Israel and 4 from Haaretz. It shows how each outlet's orientation shaped its tone, sourcing and portrayal of Netanyahu. Co-authored with Kawthar Fakirni and Meryem Youssoufi.</p>
               <div class="card-actions">
-                <a class="btn btn--primary btn--sm" href="https://canva.link/2ey2j7w4gdgknyz" target="_blank" rel="noopener noreferrer">View presentation</a>
+                <a class="btn btn--primary btn--sm" href="https://canva.link/gmp4q37odfvqvxr" target="_blank" rel="noopener noreferrer">View presentation</a>
               </div>
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" id="dw-documentary">
+            <div class="card-media">
+              <img src="images/research-dw.jpg" alt="Framing the Conflict: A Critical Study of DW's Documentary on the Gaza War presentation cover slide" />
+            </div>
             <div class="card-body">
               <div class="research-card-top">
                 <div class="research-card-tags">
@@ -162,12 +195,15 @@
               <h3 class="card-title">Framing the Conflict: A Critical Study of DW's Documentary on the Gaza War</h3>
               <p class="card-text">A textual analysis of how a DW documentary portrays Palestinians and Israelis through language, sound and flashbacks. Israeli speakers received 27:00 of airtime against 9:43 for Palestinians. Co-authored with Meryem Youssoufi and Kawtar Fakirni.</p>
               <div class="card-actions">
-                <a class="btn btn--primary btn--sm" href="https://canva.link/jq5lk4zcuqt9h9c" target="_blank" rel="noopener noreferrer">View presentation</a>
+                <a class="btn btn--primary btn--sm" href="https://canva.link/muext03aur66zvu" target="_blank" rel="noopener noreferrer">View presentation</a>
               </div>
             </div>
           </article>
 
           <article class="card">
+            <div class="card-media">
+              <img src="images/research-cancel-culture.jpg" alt="Cancel Culture within the Context of Left-Wing Turkish Elections presentation cover slide" />
+            </div>
             <div class="card-body">
               <div class="research-card-top">
                 <div class="research-card-tags">
@@ -179,7 +215,7 @@
               <h3 class="card-title">Cancel Culture within the Context of Left-Wing Turkish Elections</h3>
               <p class="card-text">An analysis of how the left used cancel culture around Turkey's elections, including against earthquake survivors and refugees. It draws on Twitter hashtags, real-life cases and friends' experiences.</p>
               <div class="card-actions">
-                <a class="btn btn--primary btn--sm" href="https://canva.link/otcjg6iqe5s4lph" target="_blank" rel="noopener noreferrer">View presentation</a>
+                <a class="btn btn--primary btn--sm" href="https://canva.link/acft4o0iszxtaom" target="_blank" rel="noopener noreferrer">View presentation</a>
               </div>
             </div>
           </article>
@@ -193,11 +229,10 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand">Batool Hamed</div>
-          <div class="footer-meta">Qatar &amp; Turkey</div>
         </div>
         <div class="footer-links">
           <a href="mailto:betool.9898@gmail.com">betool.9898@gmail.com</a>
-          <a href="https://www.linkedin.com/in/butoul-hamed-0a51371aa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/batool-hamed-4845492a5/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="contact.html">Contact</a>
         </div>
       </div>

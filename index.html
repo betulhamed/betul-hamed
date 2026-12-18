@@ -6,7 +6,7 @@
   <title>Batool Hamed — Media Research, Digital Content &amp; Strategic Communication</title>
   <meta name="description" content="Portfolio of Batool Hamed, a multilingual media and communications specialist turning research into clear messages and digital content in Arabic and English." />
   <meta property="og:title" content="Batool Hamed — Portfolio" />
-  <meta property="og:description" content="Media Research · Digital Content · Strategic Communication. Multilingual communications and research specialist in Qatar &amp; Turkey." />
+  <meta property="og:description" content="Media Research · Digital Content · Strategic Communication. Multilingual communications and research specialist." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://betulhamed.github.io/betul-hamed/" />
   <meta property="og:image" content="https://betulhamed.github.io/betul-hamed/images/og-preview.jpg" />
@@ -16,10 +16,28 @@
   <meta name="twitter:image" content="https://betulhamed.github.io/betul-hamed/images/og-preview.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <svg class="watercolor-svg-defs" aria-hidden="true">
+    <defs>
+      <filter id="watercolor-edge" x="-15%" y="-15%" width="130%" height="130%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="7" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="48" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+  <div class="watercolor-bg" aria-hidden="true">
+    <div class="watercolor-washes">
+      <span class="wash wash--red"></span>
+      <span class="wash wash--moss"></span>
+      <span class="wash wash--grey"></span>
+      <span class="wash wash--red-low"></span>
+    </div>
+    <div class="watercolor-grain"></div>
+  </div>
+
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
@@ -67,7 +85,7 @@
         <div class="section-header">
           <span class="kicker">Selected Highlights</span>
           <h2>Featured Work</h2>
-          <p>Campaigns, institutional social media, and ongoing media framing research.</p>
+          <p>Campaigns, institutional social media, and media framing research.</p>
         </div>
         <div class="card-grid card-grid--3">
           <article class="card">
@@ -87,8 +105,8 @@
           </article>
 
           <article class="card">
-            <div class="card-media">
-              <img src="images/section-social.svg" alt="Editorial graphic representing Doha Institute social media content" />
+            <div class="card-media card-media--logo">
+              <img src="images/doha-institute-logo.svg" alt="Doha Institute for Graduate Studies logo" />
             </div>
             <div class="card-body">
               <div class="tag-row">
@@ -104,16 +122,16 @@
 
           <article class="card">
             <div class="card-media">
-              <img src="images/section-research.svg" alt="Editorial graphic representing qualitative media framing research" />
+              <img src="images/research-dw.jpg" alt="Framing the Conflict: A Critical Study of DW's Documentary on the Gaza War presentation cover" />
             </div>
             <div class="card-body">
               <div class="tag-row">
                 <span class="tag tag--accent">Research</span>
               </div>
-              <h3 class="card-title">Framing Israeli military actions toward Syria in Haaretz and Ynet News</h3>
-              <p class="card-text">A qualitative framing analysis of how the English editions of Haaretz and Ynet News covered Israeli military action and security policy toward Syria after 8 December 2024.</p>
+              <h3 class="card-title">Framing the Conflict: A Critical Study of DW's Documentary on the Gaza War</h3>
+              <p class="card-text">A textual analysis of how a DW documentary portrays Palestinians and Israelis through language, sound and flashbacks. Israeli speakers received 27:00 of airtime against 9:43 for Palestinians. Co-authored with Meryem Youssoufi and Kawtar Fakirni.</p>
               <div class="card-actions">
-                <a class="btn btn--secondary btn--sm" href="research.html">Read more</a>
+                <a class="btn btn--secondary btn--sm" href="research.html#dw-documentary">View presentation</a>
               </div>
             </div>
           </article>
@@ -121,7 +139,7 @@
       </div>
     </section>
 
-    <section class="section section--alt">
+    <section class="section section--tint-moss">
       <div class="container">
         <div class="section-header">
           <span class="kicker">Portfolio Sections</span>
@@ -156,8 +174,8 @@
           </article>
 
           <article class="card">
-            <div class="card-media">
-              <img src="images/section-social.svg" alt="Social Media section graphic" />
+            <div class="card-media card-media--artwork">
+              <img src="images/explore-social.jpg" alt="Editorial collage of a camera, microphone, megaphone, and hands representing social media content" />
             </div>
             <div class="card-body">
               <h3 class="card-title">Social Media</h3>
@@ -169,8 +187,8 @@
           </article>
 
           <article class="card">
-            <div class="card-media">
-              <img src="images/section-research.svg" alt="Research section graphic" />
+            <div class="card-media card-media--artwork">
+              <img src="images/explore-research.jpg" alt="Editorial collage of a researcher with a notebook, laptop, and pencils representing media research" />
             </div>
             <div class="card-body">
               <h3 class="card-title">Research</h3>
@@ -190,11 +208,10 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand">Batool Hamed</div>
-          <div class="footer-meta">Qatar &amp; Turkey</div>
         </div>
         <div class="footer-links">
           <a href="mailto:betool.9898@gmail.com">betool.9898@gmail.com</a>
-          <a href="https://www.linkedin.com/in/butoul-hamed-0a51371aa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/batool-hamed-4845492a5/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="contact.html">Contact</a>
         </div>
       </div>

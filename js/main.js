@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Batool Hamed Portfolio — Navigation & Contact Form Behavior
+   Batool Hamed Portfolio — Navigation, Watercolor Scroll, & Contact Form
    ========================================================================== */
 
 (function () {
@@ -36,6 +36,30 @@
         closeMenu();
       }
     });
+  }
+
+  // Subtle watercolor wash movement on scroll (disabled when reduced motion is preferred)
+  var washes = document.querySelector(".watercolor-washes");
+  var prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (washes && !prefersReduced) {
+    var ticking = false;
+    var updateScrollShift = function () {
+      var shift = Math.max(-90, Math.min(0, -window.scrollY * 0.045));
+      washes.style.setProperty("--scroll-shift", shift.toFixed(1) + "px");
+      ticking = false;
+    };
+
+    window.addEventListener(
+      "scroll",
+      function () {
+        if (!ticking) {
+          window.requestAnimationFrame(updateScrollShift);
+          ticking = true;
+        }
+      },
+      { passive: true }
+    );
   }
 
   // Contact form submission (AJAX via FormSubmit)
