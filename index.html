@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="view-transition" content="same-origin" />
   <title>Batool Hamed — Media Research, Digital Content &amp; Strategic Communication</title>
   <meta name="description" content="Portfolio of Batool Hamed, a multilingual media and communications specialist turning research into clear messages and digital content in Arabic and English." />
   <meta property="og:title" content="Batool Hamed — Portfolio" />
@@ -67,30 +68,81 @@
   <main id="main-content">
     <section class="hero">
       <div class="container">
-        <div class="hero-inner">
-          <div class="hero-rule" aria-hidden="true"></div>
-          <h1>Batool Hamed</h1>
-          <p class="hero-subheadline">Media Research &middot; Digital Content &middot; Strategic Communication</p>
-          <p class="hero-intro">I am a multilingual communications and research specialist. I turn research into clear messages and content that reaches people, in Arabic and English.</p>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="#featured">View my work</a>
-            <a class="btn btn--secondary" href="contact.html">Get in touch</a>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-rule" aria-hidden="true"></div>
+            <h1 class="hero-headline">
+              <span class="hero-word" style="--word-i: 0">Batool</span>
+              <span class="hero-word" style="--word-i: 1">Hamed</span>
+            </h1>
+            <div class="hero-rotating-wrap">
+              <span class="rotating-phrase" aria-live="polite">Media Research</span>
+            </div>
+            <p class="hero-intro">I am a multilingual communications and research specialist. I turn research into clear messages and content that reaches people, in Arabic and English.</p>
+            <div class="btn-group">
+              <a class="btn btn--primary" href="#featured">View my work</a>
+              <a class="btn btn--secondary" href="contact.html">Get in touch</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-shape hero-shape--red" data-parallax="0.06"></div>
+            <div class="hero-shape hero-shape--moss" data-parallax="-0.05"></div>
+            <div class="hero-shape hero-shape--bark" data-parallax="0.04"></div>
+            <div class="hero-collage">
+              <div class="hero-thumb hero-thumb--top" data-parallax="-0.04">
+                <img src="images/syria.jpg" alt="" />
+              </div>
+              <div class="hero-thumb hero-thumb--main" data-parallax="0.05">
+                <img src="images/metalu.jpg" alt="" />
+              </div>
+              <div class="hero-thumb hero-thumb--bottom" data-parallax="0.07">
+                <img src="images/research-dw.jpg" alt="" />
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="featured">
+    <div class="marquee-band" aria-label="Areas of expertise">
+      <div class="marquee-track">
+        <span class="marquee-item">Media Research</span>
+        <span class="marquee-dot" aria-hidden="true"></span>
+        <span class="marquee-item">Digital Content</span>
+        <span class="marquee-dot" aria-hidden="true"></span>
+        <span class="marquee-item">Strategic Communication</span>
+        <span class="marquee-dot" aria-hidden="true"></span>
+        <span class="marquee-item">Arabic</span>
+        <span class="marquee-dot" aria-hidden="true"></span>
+        <span class="marquee-item">English</span>
+        <span class="marquee-dot" aria-hidden="true"></span>
+        <span class="marquee-item marquee-dup" aria-hidden="true">Media Research</span>
+        <span class="marquee-dot marquee-dup" aria-hidden="true"></span>
+        <span class="marquee-item marquee-dup" aria-hidden="true">Digital Content</span>
+        <span class="marquee-dot marquee-dup" aria-hidden="true"></span>
+        <span class="marquee-item marquee-dup" aria-hidden="true">Strategic Communication</span>
+        <span class="marquee-dot marquee-dup" aria-hidden="true"></span>
+        <span class="marquee-item marquee-dup" aria-hidden="true">Arabic</span>
+        <span class="marquee-dot marquee-dup" aria-hidden="true"></span>
+        <span class="marquee-item marquee-dup" aria-hidden="true">English</span>
+        <span class="marquee-dot marquee-dup" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <section class="section section--tint-moss" id="featured">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <span class="kicker">Selected Highlights</span>
           <h2>Featured Work</h2>
           <p>Campaigns, institutional social media, and media framing research.</p>
         </div>
         <div class="card-grid card-grid--3">
-          <article class="card">
+          <article class="card" data-reveal style="--stagger: 0">
             <div class="card-media">
-              <img src="images/metalu.jpg" alt="Metalu Metaverse Campaign cover artwork" />
+              <div class="card-media-inner" data-parallax="0.04">
+                <img src="images/metalu.jpg" alt="Metalu Metaverse Campaign cover artwork" />
+              </div>
             </div>
             <div class="card-body">
               <div class="tag-row">
@@ -104,9 +156,11 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-reveal style="--stagger: 1">
             <div class="card-media card-media--logo">
-              <img src="images/doha-institute-logo.svg" alt="Doha Institute for Graduate Studies logo" />
+              <div class="card-media-inner">
+                <img src="images/doha-institute-logo.svg" alt="Doha Institute for Graduate Studies logo" />
+              </div>
             </div>
             <div class="card-body">
               <div class="tag-row">
@@ -120,9 +174,11 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-reveal style="--stagger: 2">
             <div class="card-media">
-              <img src="images/research-dw.jpg" alt="Framing the Conflict: A Critical Study of DW's Documentary on the Gaza War presentation cover" />
+              <div class="card-media-inner" data-parallax="0.04">
+                <img src="images/research-dw.jpg" alt="Framing the Conflict: A Critical Study of DW's Documentary on the Gaza War presentation cover" />
+              </div>
             </div>
             <div class="card-body">
               <div class="tag-row">
@@ -139,17 +195,32 @@
       </div>
     </section>
 
-    <section class="section section--tint-moss">
+    <section class="section--bold-red">
       <div class="container">
-        <div class="section-header">
+        <div class="statement-inner" data-reveal>
+          <span class="kicker">Approach</span>
+          <p class="statement-text">Turning media research into clear messages and content that reaches people, in Arabic and English.</p>
+          <div class="btn-group">
+            <a class="btn btn--primary" href="about.html">Read my story</a>
+            <a class="btn btn--secondary" href="contact.html">Say hello</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint-grey">
+      <div class="container">
+        <div class="section-header" data-reveal>
           <span class="kicker">Portfolio Sections</span>
           <h2>Explore by Discipline</h2>
           <p>Browse campaigns, independent web publishing, social media production, and media research.</p>
         </div>
         <div class="card-grid card-grid--2">
-          <article class="card">
+          <article class="card" data-reveal style="--stagger: 0">
             <div class="card-media">
-              <img src="images/syria.jpg" alt="Syria and the Revolution conference banner" />
+              <div class="card-media-inner" data-parallax="0.025">
+                <img src="images/syria.jpg" alt="Syria and the Revolution conference banner" />
+              </div>
             </div>
             <div class="card-body">
               <h3 class="card-title">Campaigns</h3>
@@ -160,9 +231,11 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-reveal style="--stagger: 1">
             <div class="card-media">
-              <img src="images/lights.jpg" alt="Idaiat-Lights Arabic student blog visual" />
+              <div class="card-media-inner" data-parallax="0.05">
+                <img src="images/lights.jpg" alt="Idaiat-Lights Arabic student blog visual" />
+              </div>
             </div>
             <div class="card-body">
               <h3 class="card-title">Websites</h3>
@@ -173,9 +246,11 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-reveal style="--stagger: 2">
             <div class="card-media card-media--artwork">
-              <img src="images/explore-social.jpg" alt="Editorial collage of a camera, microphone, megaphone, and hands representing social media content" />
+              <div class="card-media-inner">
+                <img src="images/explore-social.jpg" alt="Editorial collage of a reporter with a microphone, smartphone video editing screen, and camera representing social media content" />
+              </div>
             </div>
             <div class="card-body">
               <h3 class="card-title">Social Media</h3>
@@ -186,9 +261,11 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-reveal style="--stagger: 3">
             <div class="card-media card-media--artwork">
-              <img src="images/explore-research.jpg" alt="Editorial collage of a researcher with a notebook, laptop, and pencils representing media research" />
+              <div class="card-media-inner">
+                <img src="images/explore-research.jpg" alt="Editorial collage of a researcher with a notebook, laptop, and pencils representing media research" />
+              </div>
             </div>
             <div class="card-body">
               <h3 class="card-title">Research</h3>
